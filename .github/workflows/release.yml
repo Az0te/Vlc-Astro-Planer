@@ -75,6 +75,7 @@ jobs:
         with:
           name: android-package
           path: out/*-android.zip
+          retention-days: 1
 
   # --------------------------------------------------------------------
   # 2) WINDOWS: compila el .exe real con Electron (instalador + portable)
@@ -113,6 +114,7 @@ jobs:
         with:
           name: windows-package
           path: out/*-windows.zip
+          retention-days: 1
 
   # --------------------------------------------------------------------
   # 3) LINUX: AppImage (ejecuta en cualquier distro, sin instalar) + .deb
@@ -150,6 +152,7 @@ jobs:
         with:
           name: linux-package
           path: out/*-linux.zip
+          retention-days: 1
 
   # --------------------------------------------------------------------
   # 4) macOS: .dmg + .zip. Sin firma/notarización de Apple (requiere
@@ -194,6 +197,7 @@ jobs:
         with:
           name: mac-package
           path: out/*-macos.zip
+          retention-days: 1
 
   # --------------------------------------------------------------------
   # 5) RELEASE: un único paso que sube los CUATRO zips al mismo Release,
